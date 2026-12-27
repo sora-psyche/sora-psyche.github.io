@@ -11,7 +11,7 @@ Builds:
 3. Updates all 5 Language Hubs (/sternenpsychologie/, /en/horoscope/, /es/horoscopo/, /pt/horoscopo/, /ja/horoscope/) with:
    - 5-language switcher bar + hreflang (de, en, es, pt, ja, x-default)
    - Self-referencing canonical URLs
-   - Prominent Telegram Course Channel buttons (@astrologie_lernen, @learntraditionalastrology, @aprende_astrologia, @astrologiatradicional_br, @koten_senseijutsu) + Bots
+   - Prominent Telegram Course Channel buttons (@astrologiatradicional_br, @koten_senseijutsu) + Bots
    - Full 48-lesson course curriculum section linking to live Watch Pages
 4. Updates sitemap.xml and video-sitemap.xml.
 """
@@ -40,16 +40,16 @@ LANG_CFG = {
         "hub_rel": "/sternenpsychologie/",
         "slug_prefix": "lektion",
         "site_name": "Sternenpsychologie · Sora+ Psyche",
-        "yt_url": "https://www.youtube.com/@Sternenpsychologie",
-        "yt_handle": "@Sternenpsychologie",
-        "tg_channel_url": "https://t.me/astrologie_lernen",
-        "tg_channel_label": "📲 Telegram-Kurskanal (@astrologie_lernen)",
+        "yt_url": "",
+        "yt_handle": "",
+        "tg_channel_url": "",
+        "tg_channel_label": "",
         "tg_bot_url": "https://t.me/sternenpsychologie_bot",
         "tg_bot_label": "🔮 Gratis Geburtsdatum-Check im Bot (@sternenpsychologie_bot)",
         "kicker_prefix": "Astrologie & Handlesen lernen · Video-Kurs · Lektion",
         "byline_prefix": "Sternenpsychologie · Video-Lektion + Begleittext",
         "funnel_heading": "Direkt zum Kurs & Mitmachen:",
-        "funnel_text": "Tritt unserem kostenlosen Telegram-Kurskanal bei, prüfe dein Geburtsdatum im Bot oder öffne die Kurs-Übersicht mit allen 48 Lektionen.",
+        "funnel_text": "Prüfe dein Geburtsdatum im Bot oder öffne die Kurs-Übersicht mit allen 48 Lektionen.",
         "chapters_heading": "Kapitel &amp; Zeitmarken im Video",
         "chapters_intro": "Alle Kapitel dieser Video-Lektion im Überblick – mit Klick auf die Zeitmarke springst du direkt zur Stelle im Video:",
         "series_heading": "Mehr aus dem Kurs (48 Lektionen)",
@@ -57,29 +57,24 @@ LANG_CFG = {
         "prev_label": "Vorherige Lektion",
         "next_label": "Nächste Lektion",
         "course_sec_title": "Vollständiger Video-Kurs: Astrologie &amp; Handlesen lernen (48 Lektionen)",
-        "course_sec_intro": "Jeden Tag erscheint eine neue Lektion aus unserer 48-teiligen Serie basierend auf alten Lehrbüchern. Klicke auf eine veröffentlichte Lektion, um das Video mit Zeitmarken und Begleittext direkt hier anzusehen:",
-        "watch_btn_label": "▶️ Video &amp; Text ansehen",
+        "course_sec_intro": "Jeden Tag erscheint eine neue Lektion aus unserer 48-teiligen Serie basierend auf alten Lehrbüchern. Klicke auf eine veröffentlichte Lektion, um den Begleittext direkt hier zu lesen:",
+        "watch_btn_label": "Text lesen",
         "sched_label": "Geplant für",
         "nav_html": (
             '<a href="/gesichtlesen/" style="color:var(--accent);font-weight:650;">👁 Gesichtlesen</a>\n'
             '      <a href="/handlesen/">Handlesen</a>\n'
             '      <a href="/sternenpsychologie/">Sternenpsychologie</a>\n'
             '      <a href="/shop.html">Shop</a>\n'
-            '      <a href="https://www.youtube.com/@Sternenpsychologie">YouTube</a>\n'
-            '      <a href="https://t.me/astrologie_lernen">Telegram</a>'
         ),
         "footer_disclaimer": "Sternenpsychologie · Ein Projekt von Sora+ Psyche. Allgemeine Information zur Selbstreflexion und Bildung, kein Ersatz für medizinische, therapeutische oder rechtliche Beratung.",
         "footer_links": (
             '<a href="/">Startseite</a> · <a href="/sternenpsychologie/">Sternenpsychologie</a> · '
             '<a href="/handlesen/">Handlesen</a> · <a href="/gesichtlesen/">Gesichtlesen</a> · '
-            '<a href="https://www.youtube.com/@Sternenpsychologie">YouTube</a> · '
-            '<a href="https://t.me/astrologie_lernen">Telegram-Kurs</a> · '
             '<a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>'
         ),
         "notes_html": (
             '<div class="cta">\n'
-            '    <p><strong>Begleitend zum Kurs (48 Lektionen):</strong> Folge dem kostenlosen Telegram-Kanal zum Kurs oder prüfe dein genaues Geburtsdatum (TT.MM) im Telegram-Bot.</p>\n'
-            '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/astrologie_lernen" target="_blank" rel="noopener">📲 Telegram-Kurskanal (@astrologie_lernen)</a>\n'
+            '    <p><strong>Begleitend zum Kurs (48 Lektionen):</strong> Prüfe dein genaues Geburtsdatum (TT.MM) im Telegram-Bot.</p>\n'
             '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/sternenpsychologie_bot" target="_blank" rel="noopener">🔮 Geburtsdatum-Bot (@sternenpsychologie_bot)</a>\n'
             '    <a class="btn" href="https://t.me/handlinien_bot?start=hand" target="_blank" rel="noopener">✋ Gratis 6-Seiten-PDF Handlesen (Bot)</a>\n'
             '  </div>\n'
@@ -94,16 +89,16 @@ LANG_CFG = {
         "hub_rel": "/en/horoscope/",
         "slug_prefix": "lesson",
         "site_name": "Learn Astrology, Palmistry & Horoscope · Sora+ Psyche",
-        "yt_url": "https://www.youtube.com/@HoroscopeStarPsychology",
-        "yt_handle": "@HoroscopeStarPsychology",
-        "tg_channel_url": "https://t.me/learntraditionalastrology",
-        "tg_channel_label": "📲 Telegram Course Channel (@learntraditionalastrology)",
+        "yt_url": "",
+        "yt_handle": "",
+        "tg_channel_url": "",
+        "tg_channel_label": "",
         "tg_bot_url": "https://t.me/relationshipadvice_bot",
         "tg_bot_label": "🔮 Check Your Birth Date in Telegram Bot (@relationshipadvice_bot)",
         "kicker_prefix": "Learn Astrology & Palmistry · Video Course · Lesson",
         "byline_prefix": "Star Psychology · Video Lesson + Full Study Guide",
         "funnel_heading": "Start Learning Right Now:",
-        "funnel_text": "Join our free Telegram course channel for daily study notes, check your exact birth date in the bot, or browse all 48 lessons of the course.",
+        "funnel_text": "Check your exact birth date in the bot or browse all 48 lessons of the course.",
         "chapters_heading": "Chapters &amp; Timestamps in This Video",
         "chapters_intro": "All chapters of this video lesson at a glance – click any timestamp to jump directly to that section:",
         "series_heading": "More from This Course (48 Lessons)",
@@ -111,26 +106,21 @@ LANG_CFG = {
         "prev_label": "Previous Lesson",
         "next_label": "Next Lesson",
         "course_sec_title": "Full 48-Lesson Video Course: Learn Astrology, Palmistry &amp; Natal Chart",
-        "course_sec_intro": "A new lesson from our 48-part traditional course is released every day. Click any published lesson below to watch the video with timestamps and study text:",
-        "watch_btn_label": "▶️ Watch Video &amp; Read Guide",
+        "course_sec_intro": "A new lesson from our 48-part traditional course is released every day. Click any published lesson below to read the study text:",
+        "watch_btn_label": "Read the guide",
         "sched_label": "Scheduled for",
         "nav_html": (
             '<a href="/en/face-reading/">👁 Face Reading</a>\n'
             '      <a href="/en/horoscope/">Astrology Course &amp; Horoscope</a>\n'
-            '      <a href="https://www.youtube.com/@HoroscopeStarPsychology">YouTube</a>\n'
-            '      <a href="https://t.me/learntraditionalastrology">Telegram</a>'
         ),
         "footer_disclaimer": "Star Psychology · A project of Sora+ Psyche. Traditional astrology and palmistry for self-reflection and education – not medical, psychological, legal or financial advice.",
         "footer_links": (
             '<a href="/en/horoscope/">Course &amp; Horoscope Hub</a> · <a href="/en/face-reading/">Face Reading</a> · '
-            '<a href="https://www.youtube.com/@HoroscopeStarPsychology">YouTube</a> · '
-            '<a href="https://t.me/learntraditionalastrology">Telegram Course</a> · '
             '<a href="/impressum.html">Legal Notice</a> · <a href="/datenschutz.html">Privacy</a>'
         ),
         "notes_html": (
             '<div class="cta">\n'
-            '    <p><strong>Study Along with the 48-Lesson Course:</strong> Join our official Telegram course channel or check your exact birth date (DD.MM) in our Telegram bot.</p>\n'
-            '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/learntraditionalastrology" target="_blank" rel="noopener">📲 Telegram Course Channel (@learntraditionalastrology)</a>\n'
+            '    <p><strong>Study Along with the 48-Lesson Course:</strong> Check your exact birth date (DD.MM) in our Telegram bot.</p>\n'
             '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/relationshipadvice_bot" target="_blank" rel="noopener">🔮 Birth Date Bot (@relationshipadvice_bot)</a>\n'
             '    <a class="btn" href="/en/face-reading/">👁 Free Face Reading by Selfie</a>\n'
             '  </div>\n'
@@ -145,16 +135,16 @@ LANG_CFG = {
         "hub_rel": "/es/horoscopo/",
         "slug_prefix": "leccion",
         "site_name": "Aprende Astrología y Quiromancia · Sora+ Psyche",
-        "yt_url": "https://www.youtube.com/@HoroscopoAstrologiaPsicologica",
-        "yt_handle": "@HoroscopoAstrologiaPsicologica",
-        "tg_channel_url": "https://t.me/aprende_astrologia",
-        "tg_channel_label": "📲 Canal del Curso en Telegram (@aprende_astrologia)",
+        "yt_url": "",
+        "yt_handle": "",
+        "tg_channel_url": "",
+        "tg_channel_label": "",
         "tg_bot_url": "https://t.me/psicologiaastral_bot",
         "tg_bot_label": "🔮 Consulta tu Fecha de Nacimiento en el Bot (@psicologiaastral_bot)",
         "kicker_prefix": "Aprende Astrología y Quiromancia · Curso en Video · Lección",
         "byline_prefix": "Astrología Psicológica · Video-Lección + Guía de Estudio",
         "funnel_heading": "Empieza a Aprender Ahora:",
-        "funnel_text": "Únete gratis al canal de Telegram del curso, consulta tu fecha de nacimiento exacta en el bot o explora las 48 lecciones del curso.",
+        "funnel_text": "Consulta tu fecha de nacimiento exacta en el bot o explora las 48 lecciones del curso.",
         "chapters_heading": "Capítulos y Marcas de Tiempo del Video",
         "chapters_intro": "Todos los capítulos de esta lección de un vistazo – haz clic en cualquier marca de tiempo para ir directamente a esa parte:",
         "series_heading": "Más Lecciones del Curso (48 Lecciones)",
@@ -162,26 +152,21 @@ LANG_CFG = {
         "prev_label": "Lección anterior",
         "next_label": "Siguiente lección",
         "course_sec_title": "Curso Completo en Video: Aprende Astrología, Carta Natal y Quiromancia (48 Lecciones)",
-        "course_sec_intro": "Cada día se publica una nueva lección de nuestro curso de 48 partes basado en libros antiguos. Haz clic en cualquier lección publicada para ver el video con marcas de tiempo y texto de estudio:",
-        "watch_btn_label": "▶️ Ver Video y Guía",
+        "course_sec_intro": "Cada día se publica una nueva lección de nuestro curso de 48 partes basado en libros antiguos. Haz clic en cualquier lección publicada para leer el texto de estudio:",
+        "watch_btn_label": "Leer la guía",
         "sched_label": "Programado para",
         "nav_html": (
             '<a href="/es/lectura-facial/">👁 Lectura Facial</a>\n'
             '      <a href="/es/horoscopo/">Curso de Astrología y Horóscopo</a>\n'
-            '      <a href="https://www.youtube.com/@HoroscopoAstrologiaPsicologica">YouTube</a>\n'
-            '      <a href="https://t.me/aprende_astrologia">Telegram</a>'
         ),
         "footer_disclaimer": "Astrología Psicológica · Un proyecto de Sora+ Psyche. Tradición astrológica y quiromancia para la autorreflexión y educación – no sustituye el consejo médico, psicológico, legal o financiero.",
         "footer_links": (
             '<a href="/es/horoscopo/">Curso y Horóscopo</a> · <a href="/es/lectura-facial/">Lectura Facial</a> · '
-            '<a href="https://www.youtube.com/@HoroscopoAstrologiaPsicologica">YouTube</a> · '
-            '<a href="https://t.me/aprende_astrologia">Telegram del Curso</a> · '
             '<a href="/es/impressum.html">Aviso Legal</a> · <a href="/es/datenschutz.html">Privacidad</a>'
         ),
         "notes_html": (
             '<div class="cta">\n'
-            '    <p><strong>Acompaña el Curso de 48 Lecciones:</strong> Únete a nuestro canal oficial de estudio en Telegram o consulta tu fecha de nacimiento exacta (DD.MM) en el bot.</p>\n'
-            '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/aprende_astrologia" target="_blank" rel="noopener">📲 Canal del Curso en Telegram (@aprende_astrologia)</a>\n'
+            '    <p><strong>Acompaña el Curso de 48 Lecciones:</strong> Consulta tu fecha de nacimiento exacta (DD.MM) en el bot.</p>\n'
             '    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/psicologiaastral_bot" target="_blank" rel="noopener">🔮 Bot Fecha de Nacimiento (@psicologiaastral_bot)</a>\n'
             '    <a class="btn" href="/es/lectura-facial/">👁 Lectura Facial Gratis por Selfie</a>\n'
             '  </div>\n'
@@ -196,8 +181,8 @@ LANG_CFG = {
         "hub_rel": "/pt/horoscopo/",
         "slug_prefix": "licao",
         "site_name": "Aprenda Astrologia e Quiromancia · Sora+ Psyche",
-        "yt_url": "https://www.youtube.com/@HoroscopoAstrologiaePsicologia",
-        "yt_handle": "@HoroscopoAstrologiaePsicologia",
+        "yt_url": "",
+        "yt_handle": "",
         "tg_channel_url": "https://t.me/astrologiatradicional_br",
         "tg_channel_label": "📲 Canal do Curso no Telegram (@astrologiatradicional_br)",
         "tg_bot_url": "https://t.me/astrologiadorelacionamento_bot",
@@ -213,19 +198,17 @@ LANG_CFG = {
         "prev_label": "Lição anterior",
         "next_label": "Próxima lição",
         "course_sec_title": "Curso Completo em Vídeo: Aprenda Astrologia, Mapa Astral e Quiromancia (48 Lições)",
-        "course_sec_intro": "Todos os dias sai uma nova lição do nosso curso de 48 partes baseado em livros antigos. Clique em uma lição publicada para assistir ao vídeo com minutagem e texto de estudo:",
-        "watch_btn_label": "▶️ Assistir Vídeo e Ler Guia",
+        "course_sec_intro": "Todos os dias sai uma nova lição do nosso curso de 48 partes baseado em livros antigos. Clique em uma lição publicada para ler o texto de estudo:",
+        "watch_btn_label": "Ler o guia",
         "sched_label": "Agendado para",
         "nav_html": (
             '<a href="/pt/leitura-facial/">👁 Leitura Facial</a>\n'
             '      <a href="/pt/horoscopo/">Curso de Astrologia e Horóscopo</a>\n'
-            '      <a href="https://www.youtube.com/@HoroscopoAstrologiaePsicologia">YouTube</a>\n'
             '      <a href="https://t.me/astrologiatradicional_br">Telegram</a>'
         ),
         "footer_disclaimer": "Astrologia e Psicologia · Um projeto da Sora+ Psyche. Tradição astrológica e quiromancia para autorreflexão e estudo – não substitui aconselhamento médico, psicológico, jurídico ou financeiro.",
         "footer_links": (
             '<a href="/pt/horoscopo/">Curso e Horóscopo</a> · <a href="/pt/leitura-facial/">Leitura Facial</a> · '
-            '<a href="https://www.youtube.com/@HoroscopoAstrologiaePsicologia">YouTube</a> · '
             '<a href="https://t.me/astrologiatradicional_br">Telegram do Curso</a> · '
             '<a href="/impressum.html">Aviso Legal</a> · <a href="/datenschutz.html">Privacidade</a>'
         ),
@@ -721,7 +704,7 @@ def build_sternen_pilot(inv: dict, template: str):
 <link rel="alternate" hreflang="ja" href="https://sorainfo.de/ja/horoscope/">"""
 
     article_body = """
-  <p class="lede">Wenn plötzlich Menschen aus der Vergangenheit wieder vor der Tür stehen, alte Rechnungen auftauchen oder Gespräche unerwartet scharf werden, liegt das in der astrologischen Tradition oft an einer besonderen Verdichtung am Himmel. In dieser Video-Analyse von <strong>Sternenpsychologie</strong> berechnen wir die „Knoten-Zeit“ vom 19. bis 31. Oktober 2026 – mit ihrem Nachwirken bis Mitte November – nach dem genauen Geburtsdatum.</p>
+  <p class="lede">Wenn plötzlich Menschen aus der Vergangenheit wieder vor der Tür stehen, alte Rechnungen auftauchen oder Gespräche unerwartet scharf werden, liegt das in der astrologischen Tradition oft an einer besonderen Verdichtung am Himmel. In dieser Analyse von <strong>Sternenpsychologie</strong> berechnen wir die „Knoten-Zeit“ vom 19. bis 31. Oktober 2026 – mit ihrem Nachwirken bis Mitte November – nach dem genauen Geburtsdatum.</p>
 
   <h2>Warum sich Ende Oktober und bis Mitte November ein „Knoten“ zusammenzieht</h2>
   <p>Ein Tierkreiszeichen umfasst rund dreißig Tage, doch laufende Konstellationen treffen niemals alle Grade gleich, sondern bestimmte Geburtsdaten. In der zweiten Oktoberhälfte überlagern sich zwei Faktoren: Zum einen zieht <strong>Venus durch den Skorpion</strong>, wo sie nach alter Lehre Eifersucht, alten Schmerz, finanzielle Spannung und den Wunsch weckt, frühere Beziehungen zurückzuholen. Zum anderen läuft <strong>Merkur rückläufig</strong> und verstärkt Gerüchte, unklare Nachrichten sowie Verzögerungen bei Dokumenten.</p>
@@ -761,8 +744,7 @@ def build_sternen_pilot(inv: dict, template: str):
 
     notes_and_cta = """
   <div class="cta">
-    <p><strong>Prüfe dein genaues Geburtsdatum (TT.MM) für 2026–2027:</strong> Folge dem kostenlosen Telegram-Kurskanal (@astrologie_lernen) oder erhalte im offiziellen Telegram-Bot sofort dein kostenloses 3-seitiges PDF-Dossier.</p>
-    <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/astrologie_lernen" target="_blank" rel="noopener">📲 Telegram-Kurskanal (@astrologie_lernen)</a>
+    <p><strong>Prüfe dein genaues Geburtsdatum (TT.MM) für 2026–2027:</strong> Erhalte im offiziellen Telegram-Bot sofort dein kostenloses 3-seitiges PDF-Dossier.</p>
     <a class="btn" style="margin:0 .5rem .5rem 0" href="https://t.me/sternenpsychologie_bot" target="_blank" rel="noopener">🔮 Geburtsdatum im Telegram-Bot prüfen (@sternenpsychologie_bot)</a>
     <a class="btn" href="/downloads/Geburtsdaten_Kompass_2026_2027_Starter_DE.pdf">📄 Gratis Starter-Tabelle (PDF, 6 S.)</a>
   </div>
@@ -772,7 +754,6 @@ def build_sternen_pilot(inv: dict, template: str):
 """.strip()
 
     funnel_buttons = """
-      <a class="btn" style="padding:0.55rem 0.95rem;font-size:0.9rem;" href="https://t.me/astrologie_lernen" target="_blank" rel="noopener">📲 Telegram-Kurskanal (@astrologie_lernen)</a>
       <a class="btn-teal" href="https://t.me/sternenpsychologie_bot" target="_blank" rel="noopener">🔮 Gratis Geburtsdatum-Check im Bot (@sternenpsychologie_bot)</a>
       <a class="btn-outline" href="/downloads/Geburtsdaten_Kompass_2026_2027_Starter_DE.pdf">📄 Gratis Starter-Tabelle (6 S. PDF)</a>
       <a class="btn-outline" href="/sternenpsychologie/">📋 Alle 48 Lektionen &amp; Tabelle</a>
@@ -784,7 +765,7 @@ def build_sternen_pilot(inv: dict, template: str):
         "{{LANG}}": "de",
         "{{PAGE_TITLE}}": "Venus im Skorpion & Merkur rückläufig: Horoskop nach Geburtsdatum (Video) · Sternenpsychologie",
         "{{OG_TITLE}}": "Venus im Skorpion & Merkur rückläufig: Horoskop 19.–31. Oktober 2026 nach Geburtsdatum",
-        "{{META_DESCRIPTION}}": "Video-Analyse nach genauem Geburtsdatum: Warum sich mit Venus im Skorpion und rückläufigem Merkur ein Knoten zusammenzieht, welche Geburtsdaten betroffen sind und 5 Regeln bis Mitte November.",
+        "{{META_DESCRIPTION}}": "Analyse nach genauem Geburtsdatum: Warum sich mit Venus im Skorpion und rückläufigem Merkur ein Knoten zusammenzieht, welche Geburtsdaten betroffen sind und 5 Regeln bis Mitte November.",
         "{{CANONICAL_URL}}": canonical,
         "{{HREFLANG_LINKS}}": hreflang_links,
         "{{THUMBNAIL_URL}}": thumb_url,
@@ -796,12 +777,12 @@ def build_sternen_pilot(inv: dict, template: str):
         "{{BREADCRUMB_JSON_LD}}": json.dumps(breadcrumb_ld, ensure_ascii=False, indent=2),
         "{{NAV_HTML}}": cfg["nav_html"],
         "{{LANG_SWITCHER_HTML}}": build_lang_switcher("DE", {}),
-        "{{KICKER}}": "Sternenpsychologie · Video-Analyse nach Geburtsdatum",
+        "{{KICKER}}": "Sternenpsychologie · Analyse nach Geburtsdatum",
         "{{H1}}": "Venus im Skorpion &amp; Merkur rückläufig: Horoskop nach Geburtsdatum",
-        "{{BYLINE}}": "Sternenpsychologie · 19. Oktober 2026 · Video (10:29 Min.) + Begleittext (ca. 4 Min. Lesezeit)",
+        "{{BYLINE}}": "Sternenpsychologie · 19. Oktober 2026 · Begleittext (ca. 4 Min. Lesezeit)",
         "{{IFRAME_TITLE}}": "Venus im Skorpion & Merkur rückläufig: Horoskop 19.–31. Oktober 2026 nach Geburtsdatum",
-        "{{FUNNEL_HEADING}}": "Direkt starten (passend zum Video):",
-        "{{FUNNEL_TEXT}}": "Tritt dem Telegram-Kurskanal bei, prüfe dein Geburtsdatum (TT.MM) kostenlos im Bot oder lade die 6-seitige Starter-Tabelle als PDF herunter.",
+        "{{FUNNEL_HEADING}}": "Direkt starten:",
+        "{{FUNNEL_TEXT}}": "Prüfe dein Geburtsdatum (TT.MM) kostenlos im Bot oder lade die 6-seitige Starter-Tabelle als PDF herunter.",
         "{{FUNNEL_BUTTONS}}": funnel_buttons,
         "{{ARTICLE_BODY_HTML}}": article_body,
         "{{CHAPTERS_HEADING}}": cfg["chapters_heading"],
@@ -982,9 +963,9 @@ def build_course_watch_pages(course_src: list, template: str, max_lesson_idx: in
                 s_links.append(f'    <li><a href="{o_rel}">{o_title}</a></li>')
 
             funnel_btns = (
-                f'      <a class="btn" style="padding:0.55rem 0.95rem;font-size:0.9rem;" href="{cfg["tg_channel_url"]}" target="_blank" rel="noopener">{cfg["tg_channel_label"]}</a>\n'
-                f'      <a class="btn-teal" href="{cfg["tg_bot_url"]}" target="_blank" rel="noopener">{cfg["tg_bot_label"]}</a>\n'
-                f'      <a class="btn-outline" href="{cfg["yt_url"]}" target="_blank" rel="noopener">▶️ YouTube ({cfg["yt_handle"]})</a>\n'
+                (f'      <a class="btn" style="padding:0.55rem 0.95rem;font-size:0.9rem;" href="{cfg["tg_channel_url"]}" target="_blank" rel="noopener">{cfg["tg_channel_label"]}</a>\n' if cfg["tg_channel_url"] else "") +
+                f'      <a class="btn-teal" href="{cfg["tg_bot_url"]}" target="_blank" rel="noopener">{cfg["tg_bot_label"]}</a>\n' +
+                (f'      <a class="btn-outline" href="{cfg["yt_url"]}" target="_blank" rel="noopener">▶️ YouTube ({cfg["yt_handle"]})</a>\n' if cfg["yt_url"] else "") +
                 f'      <a class="btn-outline" href="{cfg["hub_rel"]}">📋 48 Lessons</a>'
             )
 
@@ -1050,6 +1031,14 @@ def build_course_watch_pages(course_src: list, template: str, max_lesson_idx: in
     return built
 
 
+def _ssylka(cfg, k):
+    """Кнопка канала. Пусто, если канала больше нет."""
+    if not cfg[k]:
+        return ""
+    label = cfg["tg_channel_label"] if k == "tg_channel_url" else f"▶️ YouTube ({cfg['yt_handle']})"
+    return f'<a class="btn" href="{cfg[k]}" target="_blank" rel="noopener">{label}</a>'
+
+
 def build_course_section_html(course_src: list, l_code: str, max_lesson_idx: int) -> str:
     cfg = LANG_CFG[l_code]
     cards = []
@@ -1082,8 +1071,8 @@ def build_course_section_html(course_src: list, l_code: str, max_lesson_idx: int
     <h2 style="margin-top:0;">🎓 {cfg["course_sec_title"]}</h2>
     <p>{cfg["course_sec_intro"]}</p>
     <div style="margin:0.85rem 0 1.15rem;display:flex;flex-wrap:wrap;gap:0.6rem;">
-      <a class="btn" href="{cfg['tg_channel_url']}" target="_blank" rel="noopener">{cfg['tg_channel_label']}</a>
-      <a class="btn" href="{cfg['yt_url']}" target="_blank" rel="noopener">▶️ YouTube ({cfg['yt_handle']})</a>
+      {_ssylka(cfg, 'tg_channel_url')}
+      {_ssylka(cfg, 'yt_url')}
     </div>
     {"".join(cards)}
     <details style="margin-top:1rem;">
@@ -1171,7 +1160,7 @@ def update_all_5_language_hubs(course_src: list, max_lesson_idx: int):
         html = re.sub(r'(<article[^>]*>)', r'\1' + lang_bar_html, html, count=1)
 
         # 5. Ensure Telegram Course Channel button is in .hz-cta on EN/ES/PT
-        if l_code in ("EN", "ES", "PT") and cfg["tg_channel_url"] not in html:
+        if l_code in ("EN", "ES", "PT") and cfg["tg_channel_url"] and cfg["tg_channel_url"] not in html:
             html = html.replace(
                 '<div class="hz-cta">',
                 f'<div class="hz-cta"><a class="main" href="{cfg["tg_channel_url"]}">{cfg["tg_channel_label"]}</a>',
@@ -1309,7 +1298,7 @@ ES_EXTRA = [
             (227, 249, "Conclusión"),
         ],
         "body": """
-  <p class="lede">La primera quincena de noviembre de 2026 concentra cinco puntos de inflexión. En uno de ellos se toma una decisión que ya no se puede deshacer. En este video los repasamos uno por uno, según la fecha de nacimiento.</p>
+  <p class="lede">La primera quincena de noviembre de 2026 concentra cinco puntos de inflexión. En uno de ellos se toma una decisión que ya no se puede deshacer. Aquí los repasamos uno por uno, según la fecha de nacimiento.</p>
 
   <h2>Los cinco puntos de inflexión, en orden</h2>
   <ul>
@@ -1319,10 +1308,10 @@ ES_EXTRA = [
     <li><strong>13 de noviembre:</strong> reinicio kármico. Afecta sobre todo a los nacidos alrededor del 17/18 de agosto.</li>
     <li><strong>15 de noviembre:</strong> sin vuelta atrás.</li>
   </ul>
-  <p>Cada tramo del video está marcado con su minuto exacto en la lista de capítulos de más abajo.</p>
+  
 
   <h2>Cómo usar este horóscopo</h2>
-  <p>Busca tu fecha de nacimiento entre las que menciona el video y presta atención al día señalado. En la tradición astrológica, un tránsito difícil es una invitación a observar y decidir con calma, no una sentencia.</p>
+  <p>Busca tu fecha de nacimiento entre las mencionadas y presta atención al día señalado. En la tradición astrológica, un tránsito difícil es una invitación a observar y decidir con calma, no una sentencia.</p>
 """.strip(),
     },
     {
@@ -1338,7 +1327,7 @@ ES_EXTRA = [
   <h2>Cómo leer los colores</h2>
   <p><strong style="color:#e0453a">Rojo</strong> marca tensión. <strong style="color:#3f7fe0">Azul</strong> marca un giro. <strong style="color:#e0b23a">Amarillo</strong> marca lo nuevo.</p>
 
-  <h2>Las 14 fechas del video</h2>
+  <h2>Las 14 fechas</h2>
   <ul>
     <li><strong>oct–nov</strong> (rojo): Roma, una grieta en el pilar.</li>
     <li><strong>noviembre</strong> (azul): un líder mundial se retira.</li>
@@ -1355,7 +1344,7 @@ ES_EXTRA = [
     <li><strong>25 dic</strong> (rojo): una jugada brusca en el tablero.</li>
     <li><strong>fin de dic</strong> (rojo): la alianza habla de guerra.</li>
   </ul>
-  <p>Son imágenes simbólicas del propio video, pensadas como lectura astrológica de tendencias. No son hechos confirmados ni predicciones seguras.</p>
+  <p>Son imágenes simbólicas, pensadas como lectura astrológica de tendencias. No son hechos confirmados ni predicciones seguras.</p>
 """.strip(),
     },
 ]
@@ -1395,8 +1384,8 @@ def build_es_extra_pages(template: str) -> list:
         for o in others:
             s_links.append(f'    <li><a href="/{cfg["dir"]}/{o["slug"]}">{xml_escape(o["short_title"])}</a></li>')
         funnel_btns = (
-            f'      <a class="btn" style="padding:0.55rem 0.95rem;font-size:0.9rem;" href="{cfg["tg_channel_url"]}" target="_blank" rel="noopener">{cfg["tg_channel_label"]}</a>\n'
-            f'      <a class="btn-outline" href="{cfg["yt_url"]}" target="_blank" rel="noopener">▶️ YouTube ({cfg["yt_handle"]})</a>\n'
+            (f'      <a class="btn" style="padding:0.55rem 0.95rem;font-size:0.9rem;" href="{cfg["tg_channel_url"]}" target="_blank" rel="noopener">{cfg["tg_channel_label"]}</a>\n' if cfg["tg_channel_url"] else "") +
+            (f'      <a class="btn-outline" href="{cfg["yt_url"]}" target="_blank" rel="noopener">▶️ YouTube ({cfg["yt_handle"]})</a>\n' if cfg["yt_url"] else "") +
             f'      <a class="btn-outline" href="{cfg["hub_rel"]}">📋 48 lecciones</a>'
         )
         html = template
@@ -1413,7 +1402,7 @@ def build_es_extra_pages(template: str) -> list:
             "{{BYLINE}}": f"Astrología y Psicología · {e['date']} · {fmt_mmss(e['dur'])}",
             "{{IFRAME_TITLE}}": xml_escape(e["title"]),
             "{{FUNNEL_HEADING}}": "Sigue aprendiendo:",
-            "{{FUNNEL_TEXT}}": "Únete al canal gratuito de Telegram del curso o abre el curso completo con las 48 lecciones.",
+            "{{FUNNEL_TEXT}}": "Abre el curso completo con las 48 lecciones.",
             "{{FUNNEL_BUTTONS}}": funnel_btns, "{{ARTICLE_BODY_HTML}}": e["body"],
             "{{CHAPTERS_HEADING}}": "Capítulos y marcas de tiempo", "{{CHAPTERS_INTRO}}": chapters_intro,
             "{{CHAPTERS_LIST_HTML}}": chapters_html, "{{SERIES_HEADING}}": "Más contenido",

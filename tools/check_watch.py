@@ -28,9 +28,9 @@ LANG_DIRS = {
 }
 
 HUB_SPECS = [
-    ("sternenpsychologie/index.html", "https://sorainfo.de/sternenpsychologie/", "https://t.me/astrologie_lernen"),
-    ("en/horoscope/index.html", "https://sorainfo.de/en/horoscope/", "https://t.me/learntraditionalastrology"),
-    ("es/horoscopo/index.html", "https://sorainfo.de/es/horoscopo/", "https://t.me/aprende_astrologia"),
+    ("sternenpsychologie/index.html", "https://sorainfo.de/sternenpsychologie/", "https://t.me/sternenpsychologie_bot"),
+    ("en/horoscope/index.html", "https://sorainfo.de/en/horoscope/", "https://t.me/relationshipadvice_bot"),
+    ("es/horoscopo/index.html", "https://sorainfo.de/es/horoscopo/", "https://t.me/psicologiaastral_bot"),
     ("pt/horoscopo/index.html", "https://sorainfo.de/pt/horoscopo/", "https://t.me/astrologiatradicional_br"),
     ("ja/horoscope/index.html", "https://sorainfo.de/ja/horoscope/", "https://t.me/koten_senseijutsu"),
 ]
